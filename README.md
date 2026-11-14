@@ -23,4 +23,4 @@ These repositories show the implementation and current project status. I keep le
 - **AI workflows:** Anthropic and OpenAI integrations, streaming interfaces and developer tooling.
 - **Delivery:** GitHub Actions and Vercel; project-specific tests and validation commands live in the repositories.
 
-Open to software engineering opportunities in Brisbane and remote teams. Reach me by [email](mailto:henrytsaiqut@gmail.com) or [LinkedIn](https://www.linkedin.com/in/henry-tsai-973438294).
+Open to remote AI engineering, software engineering and web development opportunities, as well as Brisbane-based roles. Reach me by [email](mailto:henrytsaiqut@gmail.com) or [LinkedIn](https://www.linkedin.com/in/henry-tsai-973438294).
