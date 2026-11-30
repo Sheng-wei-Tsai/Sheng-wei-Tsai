@@ -10,7 +10,7 @@ I build web products with TypeScript, React and Next.js, with a focus on product
 
 | Project | What it does | Engineering focus |
 | --- | --- | --- |
-| [Gradland](https://github.com/Sheng-wei-Tsai/gradland) | Career tools for international IT graduates entering the Australian job market. | Next.js, Supabase, AI-assisted resume analysis, streaming responses and automated content workflows. |
+| [Gradland](https://gradland.au) ([how it's built](https://github.com/Sheng-wei-Tsai/gradland-showcase)) | Live career platform for international IT graduates entering the Australian job market. | Next.js, Supabase, AI-assisted resume analysis, streaming responses and automated content workflows. |
 | [Devfolio Advisor](https://github.com/Sheng-wei-Tsai/devfolio-advisor) | GitHub portfolio feedback through three specialised AI advisors. | GitHub OAuth, streamed AI analysis and persisted improvement checklists. |
 | [NeoQuest](https://github.com/Sheng-wei-Tsai/neoquest.nvim) | A Neovim learning game with progressive missions inside the editor. | Lua plugin architecture, environment-aware missions and local progress storage. |
 
