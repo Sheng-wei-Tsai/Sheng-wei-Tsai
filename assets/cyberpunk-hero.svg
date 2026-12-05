@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 216" width="880" height="216" role="img" aria-label="Henry (Sheng-Wei) Tsai — Software Engineer (Full-Stack &amp; AI Systems)">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#0b1024"/>
+      <stop offset="100%" stop-color="#13091f"/>
+    </linearGradient>
+    <linearGradient id="neonBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="86%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00f0ff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="2" y="2" width="876" height="212" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="2" y="2" width="876" height="212" rx="14" fill="url(#grid)"/>
+  <rect x="2" y="2" width="876" height="212" rx="14" fill="url(#glowCyan)"/>
+  <rect x="2" y="2" width="876" height="212" rx="14" fill="url(#glowPink)"/>
+  <rect x="2" y="2" width="876" height="212" rx="14" fill="url(#scan)"/>
+
+  <!-- Top accent beam -->
+  <rect x="28" y="2" width="824" height="2.5" rx="1.25" fill="url(#neonBar)"/>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M 18 42 L 18 18 L 42 18" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M 838 18 L 862 18 L 862 42" fill="none" stroke="#ff2a85" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M 18 174 L 18 198 L 42 198" fill="none" stroke="#ff2a85" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M 838 198 L 862 198 L 862 174" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="square"/>
+
+  <!-- Top Telemetry Row -->
+  <circle cx="44" cy="44" r="4" fill="#00f0ff"/>
+  <text x="58" y="48" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">SYS.ONLINE // BRISBANE_AU (AEST UTC+10)</text>
+  <text x="836" y="48" text-anchor="end" fill="#ff5ca8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">NODE.ID // SHENG-WEI-TSAI</text>
+
+  <!-- Main Name & Role -->
+  <text x="42" y="102" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.5">HENRY (SHENG-WEI) TSAI</text>
+  <text x="42" y="132" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.2">&gt; SOFTWARE ENGINEER // FULL-STACK · CLOUD · AI SYSTEMS</text>
+
+  <!-- Right-side subtle circuit artwork -->
+  <g opacity="0.72">
+    <path d="M 650 84 L 710 84 L 732 106 L 836 106" fill="none" stroke="#00f0ff" stroke-width="1.4"/>
+    <path d="M 684 128 L 748 128 L 766 110 L 836 110" fill="none" stroke="#ff2a85" stroke-width="1.2"/>
+    <circle cx="650" cy="84" r="3.5" fill="#00f0ff"/>
+    <circle cx="684" cy="128" r="3.5" fill="#ff2a85"/>
+    <circle cx="836" cy="106" r="3" fill="#00f0ff"/>
+    <circle cx="836" cy="110" r="2.5" fill="#ff2a85"/>
+  </g>
+
+  <!-- Tech Stack Chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">
+    <rect x="42" y="156" width="94" height="24" rx="5" fill="#00f0ff" fill-opacity="0.1" stroke="#00f0ff" stroke-opacity="0.5"/>
+    <text x="89" y="172" text-anchor="middle" fill="#a5f3fc">TYPESCRIPT</text>
+
+    <rect x="146" y="156" width="68" height="24" rx="5" fill="#00f0ff" fill-opacity="0.1" stroke="#00f0ff" stroke-opacity="0.5"/>
+    <text x="180" y="172" text-anchor="middle" fill="#a5f3fc">PYTHON</text>
+
+    <rect x="224" y="156" width="46" height="24" rx="5" fill="#00f0ff" fill-opacity="0.1" stroke="#00f0ff" stroke-opacity="0.5"/>
+    <text x="247" y="172" text-anchor="middle" fill="#a5f3fc">GO</text>
+
+    <rect x="280" y="156" width="56" height="24" rx="5" fill="#00f0ff" fill-opacity="0.1" stroke="#00f0ff" stroke-opacity="0.5"/>
+    <text x="308" y="172" text-anchor="middle" fill="#a5f3fc">RUST</text>
+
+    <rect x="346" y="156" width="54" height="24" rx="5" fill="#ff2a85" fill-opacity="0.12" stroke="#ff2a85" stroke-opacity="0.55"/>
+    <text x="373" y="172" text-anchor="middle" fill="#fbcfe8">AWS</text>
+
+    <rect x="410" y="156" width="84" height="24" rx="5" fill="#ff2a85" fill-opacity="0.12" stroke="#ff2a85" stroke-opacity="0.55"/>
+    <text x="452" y="172" text-anchor="middle" fill="#fbcfe8">POSTGRES</text>
+
+    <rect x="504" y="156" width="96" height="24" rx="5" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.6"/>
+    <text x="552" y="172" text-anchor="middle" fill="#e0e7ff">LLM EVALS</text>
+
+    <rect x="610" y="156" width="60" height="24" rx="5" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.6"/>
+    <text x="640" y="172" text-anchor="middle" fill="#e0e7ff">MCP</text>
+  </g>
+</svg>

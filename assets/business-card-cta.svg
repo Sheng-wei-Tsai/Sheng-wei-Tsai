@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 112" width="880" height="112" role="img" aria-label="Formal Digital Business Card — iOS AirDrop, Android Quick Share, Native vCard, 16 DIY Styles">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0a0f1a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af6a" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#f5d99b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#d4af6a" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="876" height="108" rx="14" fill="url(#cardBg)" stroke="#d4af6a" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="24" y="2" width="832" height="2" fill="url(#gold)"/>
+
+  <!-- Left: Formal Identity -->
+  <text x="34" y="30" fill="#d4af6a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="2.4">FORMAL DIGITAL BUSINESS CARD · WALLET &amp; AIRDROP READY</text>
+  <text x="34" y="58" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="700">Henry (Sheng-Wei) Tsai</text>
+  <text x="34" y="79" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5">Software Engineer — Full-Stack &amp; AI Systems · Brisbane, Australia (Remote AEST)</text>
+  <text x="34" y="97" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">gradland.au  |  henrytsaiqut@gmail.com  |  github.com/Sheng-wei-Tsai</text>
+
+  <!-- Right: CTA Pill -->
+  <rect x="626" y="26" width="222" height="60" rx="10" fill="#d4af6a" fill-opacity="0.12" stroke="#d4af6a" stroke-opacity="0.7" stroke-width="1.2"/>
+  <text x="737" y="51" text-anchor="middle" fill="#fef3c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700">Open Business Card Studio →</text>
+  <text x="737" y="71" text-anchor="middle" fill="#d4af6a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">16 Styles · .vcf · AirDrop · QR</text>
+</svg>
