@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://byhenrytsai.com/"><code>🌐 byhenrytsai.com</code></a> &nbsp;·&nbsp;
   <a href="https://gradland.au"><code>⚡ gradland.au</code></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/henry-tsai-973438294"><code>◈ LinkedIn</code></a> &nbsp;·&nbsp;
   <a href="mailto:henrytsaiqut@gmail.com"><code>✉ henrytsaiqut@gmail.com</code></a> &nbsp;·&nbsp;
@@ -25,7 +26,8 @@ I build and operate production web applications, serverless cloud data pipelines
 
 | Project | What it does | Engineering evidence |
 | --- | --- | --- |
-| **[Gradland](https://gradland.au)** (https://github.com/Sheng-wei-Tsai/gradland-showcase)) | Live career platform and AI resume analyser for international IT graduates in Australia. | Next.js, TypeScript, Supabase (PostgreSQL + RLS), Stripe, Claude API; 1,350+ commits, 20+ GitHub Actions workflows, 1,037 Vitest checks, Sentry, CI-gated LLM evals (83% pass rate, 95% cost cut). |
+| **[Two Shores Portfolio](https://byhenrytsai.com/)** ([source](https://github.com/Sheng-wei-Tsai/two-shores-portfolio)) | Interactive 3D Taiwan ↔ Brisbane portfolio (rideable Wild Wolf motorcycle + zero-JS 2D engineering index). | Three.js, cannon-es physics, procedural Blender (Python) GLB scenes, Web Audio synth, custom domain on GitHub Pages. |
+| **[Gradland](https://gradland.au)** ([engineering showcase](https://github.com/Sheng-wei-Tsai/gradland-showcase)) | Live career platform and AI resume analyser for international IT graduates in Australia. | Next.js, TypeScript, Supabase (PostgreSQL + RLS), Stripe, Claude API; 1,350+ commits, 20+ GitHub Actions workflows, 1,037 Vitest checks, Sentry, CI-gated LLM evals (83% pass rate, 95% cost cut). |
 | **[Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar)** ([live on AWS Sydney](https://pcvaw5j25zdp2wkfwloe6i66tq0xdivl.lambda-url.ap-southeast-2.on.aws/)) | Tracks Australian home-loan and savings rates daily from all 115 banks via Consumer Data Right (CDR) APIs (~22,700 rates). | Python, FastAPI, PostgreSQL, SQLite in S3, AWS Lambda, EventBridge, CloudFormation (~US$0/mo, <2 min run), Docker, 45 pytest checks across SQLite & Postgres in CI, strict CSP web UI. |
 | **[LearnForge](https://github.com/Sheng-wei-Tsai/learnforge)** ([live PWA](https://learnforge-alpha.vercel.app)) | Native macOS AI learning agent with anti-slop wiki, FSRS spaced repetition, and local-first privacy. | 11-crate Rust + Tauri v2 workspace, React/TypeScript, SQLite (FTS5), Gemini + local Ollama hybrid router, macOS resource telemetry, JSON-RPC 2.0 MCP server (4 tools), 21 Rust checks in CI. |
 | **[OzExplore](https://github.com/Sheng-wei-Tsai/ozexplore)** | Fast geospatial vector-tile API for Australian mineral deposits and mining tenements. | Go, PostGIS (`ST_AsMVT`, EPSG:3857, GiST + trigram fuzzy search), LRU tile cache (`ETag`/`304`), Docker Compose, `go test -race` unit & PostGIS integration CI. |
