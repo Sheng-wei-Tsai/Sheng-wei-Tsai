@@ -5,12 +5,16 @@
 <p align="center">
   <a href="https://byhenrytsai.com/"><code>🌐 byhenrytsai.com</code></a> &nbsp;·&nbsp;
   <a href="https://gradland.au"><code>⚡ gradland.au</code></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/henry-tsai-973438294"><code>◈ LinkedIn</code></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/henry-tsai-dev"><code>◈ LinkedIn</code></a> &nbsp;·&nbsp;
   <a href="mailto:henrytsaiqut@gmail.com"><code>✉ henrytsaiqut@gmail.com</code></a> &nbsp;·&nbsp;
   <a href="https://business-card-generator-lemon.vercel.app/card"><code>▣ Digital Business Card</code></a>
 </p>
 
-I build and operate production web applications, serverless cloud data pipelines, and reliable AI systems across **TypeScript, Python, Go, Rust, PostgreSQL, and AWS** — backed by automated tests, CI/CD gates, and production observability.
+**Junior Software Engineer · Brisbane, Australia · QUT Master of IT (Computer Science)**
+
+I build full-stack applications and data pipelines. [Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar) processes about 22,700 rates in under two minutes with Python and AWS. [Gradland](https://gradland.au) is a TypeScript and React career platform where I cut the cost of each résumé analysis by 95%.
+
+[Explore the Gradland engineering decisions](https://github.com/Sheng-wei-Tsai/gradland-showcase) · [Try LearnForge](https://learnforge-alpha.vercel.app) · [See the OzExplore API tests](https://github.com/Sheng-wei-Tsai/ozexplore/blob/HEAD/internal/api/api_test.go)
 
 <p align="center">
   <a href="https://business-card-generator-lemon.vercel.app/card">
@@ -30,10 +34,12 @@ I build and operate production web applications, serverless cloud data pipelines
 | **[Gradland](https://gradland.au)** ([engineering showcase](https://github.com/Sheng-wei-Tsai/gradland-showcase)) | Live career platform and AI resume analyser for international IT graduates in Australia. | Next.js, TypeScript, Supabase (PostgreSQL + RLS), Stripe, Claude API; 1,350+ commits, 20+ GitHub Actions workflows, 1,037 Vitest checks, Sentry, CI-gated LLM evals (83% pass rate, 95% cost cut). |
 | **[Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar)** ([live on AWS Sydney](https://pcvaw5j25zdp2wkfwloe6i66tq0xdivl.lambda-url.ap-southeast-2.on.aws/)) | Tracks Australian home-loan and savings rates daily from all 115 banks via Consumer Data Right (CDR) APIs (~22,700 rates). | Python, FastAPI, PostgreSQL, SQLite in S3, AWS Lambda, EventBridge, CloudFormation (~US$0/mo, <2 min run), Docker, 45 pytest checks across SQLite & Postgres in CI, strict CSP web UI. |
 | **[LearnForge](https://github.com/Sheng-wei-Tsai/learnforge)** ([live PWA](https://learnforge-alpha.vercel.app)) | Native macOS AI learning agent with anti-slop wiki, FSRS spaced repetition, and local-first privacy. | 11-crate Rust + Tauri v2 workspace, React/TypeScript, SQLite (FTS5), Gemini + local Ollama hybrid router, macOS resource telemetry, JSON-RPC 2.0 MCP server (4 tools), 21 Rust checks in CI. |
-| **[OzExplore](https://github.com/Sheng-wei-Tsai/ozexplore)** | Fast geospatial vector-tile API for Australian mineral deposits and mining tenements. | Go, PostGIS (`ST_AsMVT`, EPSG:3857, GiST + trigram fuzzy search), LRU tile cache (`ETag`/`304`), Docker Compose, `go test -race` unit & PostGIS integration CI. |
+| **[OzExplore](https://github.com/Sheng-wei-Tsai/ozexplore)** | Go and PostGIS API for search and vector tiles. | [API tests](https://github.com/Sheng-wei-Tsai/ozexplore/blob/HEAD/internal/api/api_test.go) cover the service. |
+| **[Coffee Encyclopedia](https://github.com/Sheng-wei-Tsai/coffee-encyclopedia)** | TypeScript interactive guide to 26 brewing methods, with a phone latte art simulator. | [Simulation tests](https://github.com/Sheng-wei-Tsai/coffee-encyclopedia/tree/HEAD/src/features/latte-sim/core/__tests__) for tilt, pouring and fluid motion. |
+| **[Learn AI Coding Starter](https://github.com/Sheng-wei-Tsai/learn-ai-coding-starter)** (coursework) | Built a tree-walking interpreter for SlopLang in Python on Boot.dev. | Syntax checking and expression evaluation. |
 | **[Business Card Generator](https://github.com/Sheng-wei-Tsai/business-card-generator)** ([live studio](https://business-card-generator-lemon.vercel.app) · [my card](https://business-card-generator-lemon.vercel.app/card)) | 16-style DIY digital business card studio with iOS AirDrop, Android Quick Share, `.vcf` contacts, QR, and pluggable Apple/Google Wallet routes. | Next.js, TypeScript, Tailwind CSS v4, RFC 6350 vCard 3.0, zero-DB base64url share codec, PWA manifest, Vitest CI. |
 | **[Devfolio Advisor](https://github.com/Sheng-wei-Tsai/devfolio-advisor)** | Developer portfolio review workbench powered by three specialised streaming AI advisors. | Next.js, TypeScript, Supabase, GitHub OAuth, deterministic CI eval suite (13 checks + 4 fixture expectations). |
-| **[NeoQuest.nvim](https://github.com/Sheng-wei-Tsai/neoquest.nvim)** | Open-source Neovim learning game delivering RPG-style editing missions inside live buffers. | Lua plugin architecture, live buffer validator, CI test workflow, adapts across 5+ Neovim/LSP setups. |
+| **[NeoQuest.nvim](https://github.com/Sheng-wei-Tsai/neoquest.nvim)** ([video](https://github.com/Sheng-wei-Tsai/neoquest.nvim/blob/HEAD/docs/demo/neoquest-demo.mp4)) | Open-source Neovim learning game delivering RPG-style editing missions inside live buffers. | Lua plugin architecture, live buffer validator, CI test workflow, adapts across 5+ Neovim/LSP setups. |
 
 <p align="center">
   <img src="./assets/cyberpunk-divider.svg" alt="" width="100%" />
@@ -49,4 +55,4 @@ I build and operate production web applications, serverless cloud data pipelines
 
 ---
 
-`STATUS: OPEN_TO_WORK` — Graduate / Junior **Software Engineer, Full-Stack, Backend, and AI Systems** roles in Brisbane (hybrid/on-site) or Australia/APAC remote (AEST). Full unrestricted Australian work rights (subclass 485 until Oct 2027). Reach me via [email](mailto:henrytsaiqut@gmail.com) or [LinkedIn](https://www.linkedin.com/in/henry-tsai-973438294).
+`STATUS: OPEN_TO_WORK` — Graduate / Junior **Software Engineer, Full-Stack, Backend, and AI Systems** roles in Brisbane (hybrid/on-site) or Australia/APAC remote (AEST). Reach me via [email](mailto:henrytsaiqut@gmail.com) or [LinkedIn](https://www.linkedin.com/in/henry-tsai-dev).
