@@ -2,6 +2,10 @@
   <img src="./assets/cyberpunk-hero.svg" alt="Henry (Sheng-Wei) Tsai | Full-Stack Software Engineer in Brisbane" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/henry-flip.gif" alt="Henry Tsai’s portrait flips to an illustration of him holding a laptop" width="200" />
+</p>
+
 # Henry Tsai
 
 I'm a full-stack software engineer in Brisbane. I built [Gradland](https://gradland.au) with TypeScript and React to help graduates prepare for job applications. I use Python and AWS to compare Australian home loans in [Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar).
