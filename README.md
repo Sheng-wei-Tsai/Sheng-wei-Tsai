@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/taipei.svg" alt="Taipei 101, Taiwan" width="36%" /> <img src="./assets/henry-flip.gif" alt="Henry Tsai’s portrait flips to an illustration of him holding a laptop" width="24%" /> <img src="./assets/brisbane.svg" alt="Story Bridge, Brisbane, Australia" width="36%" />
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sheng-wei-Tsai/Sheng-wei-Tsai/5136861b47ac0eb2f8a00a8492b85f8ac1f309dd/assets/taipei.svg" /><img src="./assets/taipei.svg" alt="Taipei 101, Taiwan" width="36%" /></picture> <img src="./assets/henry-flip.gif" alt="Henry Tsai’s portrait flips to an illustration of him holding a laptop" width="24%" /> <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sheng-wei-Tsai/Sheng-wei-Tsai/5136861b47ac0eb2f8a00a8492b85f8ac1f309dd/assets/brisbane.svg" /><img src="./assets/brisbane.svg" alt="Story Bridge, Brisbane, Australia" width="36%" /></picture>
 </p>
 
 # Henry Tsai

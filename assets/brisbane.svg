@@ -1,4 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Brisbane skyline">
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    [fill="#b5d8fa"], [fill="#ffd89a"] { animation: shimmer 6s ease-in-out infinite; }
+    rect[height="1.4"], rect[fill="#663567"] { animation: ripple 4s ease-in-out infinite; }
+    rect:nth-child(2n) { animation-delay: -1.4s; }
+    rect:nth-child(3n) { animation-delay: -2.7s; }
+    rect:nth-child(5n) { animation-delay: -0.6s; }
+    rect:nth-child(7n) { animation-delay: -3.3s; }
+    .spark { animation: shimmer 4s ease-in-out infinite; }
+    .late { animation-delay: -2s; }
+    .east { animation: cross 12s linear infinite; }
+    .west { animation: cross 12s -4s linear reverse infinite; }
+    @keyframes cross { from { transform: translateX(-100px); } to { transform: translateX(420px); } }
+    @keyframes shimmer { 0%, 100% { opacity: .16; } 50% { opacity: 1; } }
+    @keyframes ripple {
+      0%, 100% { transform: translateX(-6px); opacity: .35; }
+      50% { transform: translateX(6px); opacity: 1; }
+    }
+  }
+</style>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070e20"/><stop offset=".45" stop-color="#41245c"/><stop offset=".76" stop-color="#ef6596"/><stop offset="1" stop-color="#111933"/></linearGradient>
  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff956f"/><stop offset="1" stop-color="#fc3889"/></linearGradient>
@@ -371,5 +391,17 @@
 <rect x="228" y="181" width="8" height="1.4" fill="#ff73b5"/>
 <rect x="246" y="192" width="13" height="1.4" fill="#ff73b5"/>
 <rect x="241" y="203" width="18" height="1.4" fill="#ff73b5"/>
+<g fill="#fff4bf" class="east">
+  <path d="M-14 137h14m45 0h8" stroke="#ffbc6b" stroke-width="2" opacity=".55"/>
+  <circle cy="137" r="1.6"/><circle cx="53" cy="137" r="1.6"/>
+</g>
+<g fill="#ff897d" class="west">
+  <path d="M0 141h10m54 0h12" stroke="#ff607c" stroke-width="2" opacity=".55"/>
+  <circle cy="141" r="1.6"/><circle cx="64" cy="141" r="1.6"/>
+</g>
+<g fill="#fffce7">
+  <path class="spark" transform="translate(199 28)" d="M0-6L1-1 5 0 1 1 0 6-1 1-5 0-1-1Z"/>
+  <path class="spark late" transform="translate(292 52) scale(.7)" d="M0-6L1-1 5 0 1 1 0 6-1 1-5 0-1-1Z"/>
+</g>
 <g font-family="Arial,sans-serif" font-weight="bold" fill="white"><text x="17" y="34" font-size="26" letter-spacing="1">BRISBANE</text><text x="19" y="52" fill="#ff73b5" font-size="12" letter-spacing="3">AUSTRALIA</text></g>
 </g></svg>
