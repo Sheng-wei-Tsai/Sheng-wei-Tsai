@@ -4,13 +4,13 @@
 
 # Henry Tsai
 
-I'm a full-stack software engineer in Brisbane. I build tools for people applying for their first IT job in Australia and for home buyers comparing loans.
+I'm a full-stack software engineer in Brisbane. I built [Gradland](https://gradland.au) with TypeScript and React to help graduates prepare for job applications. I use Python and AWS to compare Australian home loans in [Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar).
 
 I have a Master of Information Technology from QUT and full Australian work rights. I'm looking for a **graduate or junior software engineering role** in Brisbane or remote within Australia.
 
 [Portfolio](https://byhenrytsai.com/) · [LinkedIn](https://www.linkedin.com/in/henry-tsai-dev) · [Email](mailto:henrytsaiqut@gmail.com) · [Digital card](https://business-card-generator-lemon.vercel.app/card)
 
-## Two bugs worth a look
+## Engineering case studies
 
 ### [Gradland](https://gradland.au) · TypeScript, React, Next.js, Supabase
 
@@ -18,7 +18,9 @@ Graduates use Gradland to compare a resume with a job ad and practise for interv
 
 I ran 12 synthetic resumes three times each. After raising the token limit and switching models, **30 of 36 runs passed every check**, up from 2. Cost per analysis fell from US$0.040 to US$0.002.
 
-[Read the experiment and its limits](https://github.com/Sheng-wei-Tsai/gradland-showcase/blob/main/docs/adr/005-resume-analyser-evals.md) · [Explore the architecture](https://github.com/Sheng-wei-Tsai/gradland-showcase)
+The six remaining failures were output formatting errors. I'd test schema enforcement next, keeping the model and cases fixed so I can isolate its effect.
+
+[Compare both configurations](https://github.com/Sheng-wei-Tsai/gradland-showcase/blob/main/docs/adr/005-resume-analyser-evals.md) · [Read the evaluation report](https://github.com/Sheng-wei-Tsai/gradland/blob/main/evals/resume-analyser/results/baseline.md) · [See how I test for invented numbers in resume rewrites](https://github.com/Sheng-wei-Tsai/gradland/blob/main/__tests__/lib/resume-analyser-evals.test.ts)
 
 ### [Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar) · Python, FastAPI, AWS Lambda
 
