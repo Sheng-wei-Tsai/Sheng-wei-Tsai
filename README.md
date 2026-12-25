@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/henry-flip.gif" alt="Henry Tsai’s portrait flips to an illustration of him holding a laptop" width="200" />
+  <img src="./assets/taipei.svg" alt="Taipei 101, Taiwan" width="36%" /> <img src="./assets/henry-flip.gif" alt="Henry Tsai’s portrait flips to an illustration of him holding a laptop" width="24%" /> <img src="./assets/brisbane.svg" alt="Story Bridge, Brisbane, Australia" width="36%" />
 </p>
 
 # Henry Tsai
