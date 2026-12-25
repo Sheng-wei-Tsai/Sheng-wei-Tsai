@@ -24,11 +24,11 @@ The six remaining failures were output formatting errors. I'd test schema enforc
 
 ### [Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar) · Python, FastAPI, AWS Lambda
 
-Why would a 6% home loan rank ahead of a 5% loan? In my example, the buyer needs to borrow 80% of the property value. The cheaper loan caps borrowing at 60%, and the bank puts that limit in the product name.
+I wanted to know which card I'd use for groceries. I could check the fees on two Coles cards through the bank's API, but I couldn't verify how many Flybuys points the same shop would earn.
 
-I changed the ranking logic to check eligibility before sorting by rate. You can run the same FastAPI endpoint locally with two fictional offers and an in-memory database.
+That changed what I show on screen. Each card has two dates, the last time my AWS job tried to check it and the last time it could verify the terms. If those checks fail for 30 days, I take that card out of the ranking. The others stay in.
 
-[Reproduce the case](https://github.com/Sheng-wei-Tsai/bank-rate-radar/blob/main/docs/product-story.md) · [Browse the tests](https://github.com/Sheng-wei-Tsai/bank-rate-radar/tree/main/tests)
+[See the card checks](https://github.com/Sheng-wei-Tsai/bank-rate-radar/tree/main/docs/proof/card-refresh) · [Try the app](https://pcvaw5j25zdp2wkfwloe6i66tq0xdivl.lambda-url.ap-southeast-2.on.aws/) · [Run my home loan example where 6% beats 5%](https://github.com/Sheng-wei-Tsai/bank-rate-radar/blob/main/docs/product-story.md)
 
 ## More projects
 
