@@ -56,5 +56,5 @@ I wanted two friends on the same Wi-Fi to play each other without anyone on the 
 | --- | --- |
 | [UNIT 2 Hostel](https://github.com/Sheng-wei-Tsai/ann-hostel-ayutthaya) | A live website in three languages for an 8-bed hostel in Thailand, built with Next.js and PostgreSQL. A database rule stops two guests getting the same bed. [Visit the site](https://annhostelinayutthaya.vercel.app) |
 | [OzExplore](https://github.com/Sheng-wei-Tsai/ozexplore) | A Go API that filters Australian mining data in PostGIS and returns vector tiles. [API tests](https://github.com/Sheng-wei-Tsai/ozexplore/blob/main/internal/api/api_test.go) |
-| [HengentOS](https://github.com/Sheng-wei-Tsai/HengentOS) | A Rust and Tauri command center for macOS that shows my projects, AI plans and machine health in one place. [Try the browser demo](https://github.com/Sheng-wei-Tsai/HengentOS#try-the-demo) |
+| [HengentOS](https://github.com/Sheng-wei-Tsai/HengentOS) | A local-first macOS command center built with Rust, Tauri and React. Explore project activity, system health and AI subscriptions with sample data. **[Try the live demo](https://hengentos.vercel.app/)** |
 | [Two Shores](https://github.com/Sheng-wei-Tsai/two-shores-portfolio) | A rideable motorcycle connects Taiwan and Brisbane in my Three.js portfolio. I worked as a motorcycle mechanic before moving into software. |
