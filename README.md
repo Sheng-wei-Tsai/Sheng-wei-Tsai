@@ -26,6 +26,14 @@ The six remaining failures were output formatting errors. I'd test schema enforc
 
 [Compare both configurations](https://github.com/Sheng-wei-Tsai/gradland-showcase/blob/main/docs/adr/005-resume-analyser-evals.md) · [Read the evaluation report](https://github.com/Sheng-wei-Tsai/gradland/blob/main/evals/resume-analyser/results/baseline.md) · [See how I test for invented numbers in resume rewrites](https://github.com/Sheng-wei-Tsai/gradland/blob/main/__tests__/lib/resume-analyser-evals.test.ts)
 
+### [Haofada Motor Studio](https://motor-studio-ecommerce.vercel.app/en) · Next.js, TypeScript, Three.js
+
+I used to work as a motorcycle mechanic. For a workshop in Taipei, I built a way for English-speaking riders to describe a fault in Traditional Chinese. They pick a symptom, add their scooter model and show the mechanic a note asking for a quote. The note stays in the browser.
+
+I also built an interactive model of the workshop. Riders can rotate it, look inside the service bay or pause the animation. I tested the site with WebGL disabled to make sure riders could still find the shop and call for a visit.
+
+[Try the repair note](https://motor-studio-ecommerce.vercel.app/en/check) · [Explore the workshop](https://motor-studio-ecommerce.vercel.app/island) · [Source and tests](https://github.com/Sheng-wei-Tsai/rebuild_motor_studio_ecommerce)
+
 ### [Bank Rate Radar](https://github.com/Sheng-wei-Tsai/bank-rate-radar) · Python, FastAPI, AWS Lambda
 
 I wanted to know which card I'd use for groceries. I could check the fees on two Coles cards through the bank's API, but I couldn't verify how many Flybuys points the same shop would earn.
