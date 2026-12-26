@@ -34,10 +34,18 @@ That changed what I show on screen. Each card has two dates, the last time my AW
 
 [See the card checks](https://github.com/Sheng-wei-Tsai/bank-rate-radar/tree/main/docs/proof/card-refresh) · [Try the app](https://pcvaw5j25zdp2wkfwloe6i66tq0xdivl.lambda-url.ap-southeast-2.on.aws/) · [Run my home loan example where 6% beats 5%](https://github.com/Sheng-wei-Tsai/bank-rate-radar/blob/main/docs/product-story.md)
 
+### [NeoQuest](https://github.com/Sheng-wei-Tsai/neoquest.nvim) · Lua, Go, Neovim, WebSocket
+
+NeoQuest is a terminal game that teaches Vim. Each lesson is a short fight, and you attack by making real edits in Neovim.
+
+I wanted two friends on the same Wi-Fi to play each other without anyone on the network changing the match. The host's certificate fingerprint travels inside the invite, so the other player's game can tell a real host from a fake one. My test puts a fake host in the middle and checks that the connection is refused.
+
+[Watch the demo and play](https://github.com/Sheng-wei-Tsai/neoquest.nvim) · [Run the attack test](https://github.com/Sheng-wei-Tsai/neoquest.nvim/blob/master/scripts/duel-mitm.sh) · [Read the security review](https://github.com/Sheng-wei-Tsai/neoquest.nvim/blob/master/docs/reviews/2026-12-26-duel-release-security-review.md)
+
 ## More projects
 
 | Project | What to look at |
 | --- | --- |
 | [OzExplore](https://github.com/Sheng-wei-Tsai/ozexplore) | A Go API that filters Australian mining data in PostGIS and returns vector tiles. [API tests](https://github.com/Sheng-wei-Tsai/ozexplore/blob/main/internal/api/api_test.go) |
-| [HengentOS](https://github.com/Sheng-wei-Tsai/learnforge) | A Rust and Tauri desktop project for local learning and review. The public repository still uses the LearnForge name. |
+| [HengentOS](https://github.com/Sheng-wei-Tsai/HengentOS) | A Rust and Tauri command center for macOS that shows my projects, AI plans and machine health in one place. [Try the browser demo](https://github.com/Sheng-wei-Tsai/HengentOS#try-the-demo) |
 | [Two Shores](https://github.com/Sheng-wei-Tsai/two-shores-portfolio) | A rideable motorcycle connects Taiwan and Brisbane in my Three.js portfolio. I worked as a motorcycle mechanic before moving into software. |
